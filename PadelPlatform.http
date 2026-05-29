@@ -1,0 +1,6 @@
+@PadelPlatform_HostAddress = http://localhost:5198
+
+GET {{PadelPlatform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
