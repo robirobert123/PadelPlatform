@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Proiecte\\Proiect Master\\PadelPlatform\\PadelPlatform\\PadelPlatform.csproj": {}
+    "D:\\Proiect Master\\PadelPlatfrom\\PadelPlatform\\PadelPlatform.csproj": {}
   },
   "projects": {
-    "D:\\Proiecte\\Proiect Master\\PadelPlatform\\PadelPlatform\\PadelPlatform.csproj": {
+    "D:\\Proiect Master\\PadelPlatfrom\\PadelPlatform\\PadelPlatform.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Proiecte\\Proiect Master\\PadelPlatform\\PadelPlatform\\PadelPlatform.csproj",
+        "projectUniqueName": "D:\\Proiect Master\\PadelPlatfrom\\PadelPlatform\\PadelPlatform.csproj",
         "projectName": "PadelPlatform",
-        "projectPath": "D:\\Proiecte\\Proiect Master\\PadelPlatform\\PadelPlatform\\PadelPlatform.csproj",
+        "projectPath": "D:\\Proiect Master\\PadelPlatfrom\\PadelPlatform\\PadelPlatform.csproj",
         "packagesPath": "C:\\Users\\rober\\.nuget\\packages\\",
-        "outputPath": "D:\\Proiecte\\Proiect Master\\PadelPlatform\\PadelPlatform\\obj\\",
+        "outputPath": "D:\\Proiect Master\\PadelPlatfrom\\PadelPlatform\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -64,19 +65,31 @@
               "target": "Package",
               "version": "[10.0.8, )"
             },
-            "Microsoft.EntityFrameworkCore.Sqlite": {
+            "Microsoft.EntityFrameworkCore": {
               "target": "Package",
               "version": "[10.0.8, )"
             },
-            "Microsoft.EntityFrameworkCore.Tools": {
+            "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[10.0.8, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
               "target": "Package",
               "version": "[10.0.8, )"
             },
             "Nethereum.Web3": {
               "target": "Package",
               "version": "[6.1.0, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
             },
             "Scalar.AspNetCore": {
               "target": "Package",
@@ -102,7 +115,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300-preview.0.26177.108/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.AspNetCore": "(,10.0.32767]",
             "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

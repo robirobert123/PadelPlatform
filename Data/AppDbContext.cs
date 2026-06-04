@@ -21,7 +21,7 @@ namespace PadelPlatform.Data
                     Email = "admin@admin.com",
                     Password = BCrypt.Net.BCrypt.HashPassword("admin123"),
                     Role = "Admin",
-                    CreatedAt = DateTime.UtcNow
+                    CreatedAt = new DateTime(2024, 1, 1)
                 }
             );
 

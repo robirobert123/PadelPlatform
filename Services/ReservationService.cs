@@ -45,7 +45,7 @@ namespace PadelPlatform.Services
             return await GetReservationDTO(reservation.Id);
         }
 
-        public async Task<List<ReservationResponseDTO>> GetRezervationUser(int userId)
+        public async Task<List<ReservationResponseDTO>> GetReservationUser(int userId)
         {
             return await _context.Reservations
                 .Include(r => r.User)
@@ -95,7 +95,7 @@ namespace PadelPlatform.Services
             if (reservation == null)
                 throw new Exception("Reservation not found");
 
-            if (newStatus == "Approved")
+            if (newStatus == "approved")
             {
                 var txHash = await _blockchainService.RegisterReservation(
                     reservation.Id,
@@ -105,6 +105,10 @@ namespace PadelPlatform.Services
 
                 reservation.BlockchainTxHash = txHash;
             }
+
+            reservation.Status = newStatus;
+            _context.Reservations.Update(reservation);
+
 
             await _context.SaveChangesAsync();
             return await GetReservationDTO(reservationId);

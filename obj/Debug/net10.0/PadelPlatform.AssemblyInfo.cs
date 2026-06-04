@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PadelPlatform")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6cd461c39845f2e2f3850f970063a01639db2989")]
 [assembly: System.Reflection.AssemblyProductAttribute("PadelPlatform")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PadelPlatform")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

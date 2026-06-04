@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.6.11723.189 insiders
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PadelPlatform", "PadelPlatform.csproj", "{9CA7FC42-E206-338C-A7E9-AC2720FBD084}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CA7FC42-E206-338C-A7E9-AC2720FBD084}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CA7FC42-E206-338C-A7E9-AC2720FBD084}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CA7FC42-E206-338C-A7E9-AC2720FBD084}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CA7FC42-E206-338C-A7E9-AC2720FBD084}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1CF610E4-5D34-492E-ACA6-476904880752}
+	EndGlobalSection
+EndGlobal
